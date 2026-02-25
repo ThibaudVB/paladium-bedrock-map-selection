@@ -1,0 +1,10 @@
+name: MonPremierPlugin
+main: fr.Thibaud_VB.monplugin.Main
+version: "1.0"
+api: ["1.0.13"]
+author: Thibaud_VB
+
+commands:
+  heal:
+    description: "Restaure toute la vie et la faim"
+    usage: "/heal"
